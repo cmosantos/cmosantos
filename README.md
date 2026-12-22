@@ -15,6 +15,9 @@
   <a href="./certificados/github-certificação.pdf">
     <img src="https://img.shields.io/badge/GitHub-GH--900-2EA44F?style=plastic&logo=github&logoColor=white" alt="GitHub Foundations GH-900" height="24">
   </a>
+  <a href="./certificados/magalu-cloud.pdf">
+    <img src="https://img.shields.io/badge/Magalu%20Cloud-Fundamentos-0086FF?style=plastic" alt="Magalu Cloud Certified: Fundamentos (FM)" height="24">
+  </a>
   <a href="https://education.oracle.com/">
     <img src="https://img.shields.io/badge/Oracle-Certificações-F80000?style=plastic&logo=oracle&logoColor=white" alt="Certificações Oracle" height="24">
   </a>
